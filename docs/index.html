@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>每日重點新聞｜3～5 分鐘晨間語音播報</title>
+  <meta name="description" content="打開網頁點一下，播放 3～5 分鐘的今日重要新聞。每天台灣時間 06:30 自動更新，收錄國內 4 則、國際 3 則重點與原文來源連結。" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%23B83B2A'/><polygon points='25,18 25,46 47,32' fill='%23FFFFFF'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="masthead">
+      <div class="masthead-top">
+        <span class="brand-kicker">DAILY NEWS BRIEFING · 每日 06:30 自動更新</span>
+        <span id="today-badge" class="date-pill" aria-live="polite">載入今日日期…</span>
+      </div>
+      <h1 class="site-title">今日重點新聞</h1>
+      <p class="site-subtitle">點一下，3～5 分鐘聽完國內 4 則、國際 3 則重要焦點</p>
+    </header>
+
+    <main id="app-main">
+      <!-- 載入狀態 -->
+      <section id="loading-panel" class="status-card" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p class="status-heading">正在檢查今日新聞更新狀態…</p>
+        <p class="status-desc">會核對台灣今日日期與音檔完整性</p>
+      </section>
+
+      <!-- 失敗／尚未更新防護狀態（預設隱藏，日期非今日或產製失敗時顯示） -->
+      <section id="stale-panel" class="stale-card hidden" role="alert" aria-live="assertive">
+        <div class="stale-badge">尚未更新</div>
+        <h2 class="stale-title">今天尚未更新</h2>
+        <p id="stale-reason" class="stale-reason">
+          今日新聞語音尚未產生完成，為避免誤導，系統不顯示舊日新聞冒充今日內容。
+        </p>
+        <dl class="stale-meta">
+          <div class="meta-row">
+            <dt>台灣今日日期</dt>
+            <dd id="stale-today-date">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>網站最新資料日期</dt>
+            <dd id="stale-data-date">—</dd>
+          </div>
+          <div class="meta-row">
+            <dt>最近一次排程紀錄</dt>
+            <dd id="stale-last-log">—</dd>
+          </div>
+        </dl>
+        <div class="stale-actions">
+          <button id="retry-btn" type="button" class="secondary-btn">重新檢查是否已更新</button>
+        </div>
+      </section>
+
+      <!-- 今日正常內容區（僅當日期為台灣今日且驗證通過才顯示） -->
+      <div id="today-content" class="hidden">
+        <section class="player-card" aria-label="今日新聞語音播放器">
+          <div class="player-header">
+            <div>
+              <span class="live-chip">今日已更新</span>
+              <h2 id="briefing-date-title" class="player-date">今日新聞播報</h2>
+            </div>
+            <div class="duration-badge">
+              <span id="meta-duration">--:--</span>
+            </div>
+          </div>
+
+          <button id="play-toggle-btn" type="button" class="big-play-btn" aria-label="播放或暫停今日新聞">
+            <span id="play-icon" class="play-icon" aria-hidden="true">▶</span>
+            <span id="play-label" class="play-label">點一下播放今日新聞</span>
+          </button>
+
+          <div class="progress-wrap">
+            <div class="time-row">
+              <span id="current-time">0:00</span>
+              <span id="total-time">0:00</span>
+            </div>
+            <input
+              id="seek-slider"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              class="seek-slider"
+              aria-label="播放進度"
+            />
+          </div>
+
+          <div class="player-controls">
+            <button id="rewind-btn" type="button" class="ctrl-btn" aria-label="倒轉 15 秒">↺ 15秒</button>
+            <button id="speed-btn" type="button" class="ctrl-btn" aria-label="切換播放速度">1.0x</button>
+            <button id="forward-btn" type="button" class="ctrl-btn" aria-label="快轉 15 秒">15秒 ↻</button>
+          </div>
+
+          <p id="player-error" class="player-error hidden" role="alert"></p>
+
+          <!-- 原生音檔元件，保留作為無障礙與系統控制中心整合 -->
+          <audio id="news-audio" preload="metadata" playsinline></audio>
+
+          <div class="player-footnote">
+            <span id="meta-counts">國內 4 則 · 國際 3 則</span>
+            <span aria-hidden="true">·</span>
+            <span id="meta-generated">更新時間：—</span>
+          </div>
+        </section>
+
+        <!-- 國內 4 則 -->
+        <section class="news-section" aria-labelledby="domestic-heading">
+          <div class="section-head">
+            <h2 id="domestic-heading" class="section-title">國內焦點</h2>
+            <span class="section-count">4 則</span>
+          </div>
+          <ol id="domestic-list" class="news-list"></ol>
+        </section>
+
+        <!-- 國際 3 則 -->
+        <section class="news-section" aria-labelledby="international-heading">
+          <div class="section-head">
+            <h2 id="international-heading" class="section-title">國際焦點</h2>
+            <span class="section-count">3 則</span>
+          </div>
+          <ol id="international-list" class="news-list"></ol>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>資料出處：<a href="https://www.cna.com.tw/" target="_blank" rel="noopener noreferrer">中央通訊社</a>、<a href="https://news.pts.org.tw/" target="_blank" rel="noopener noreferrer">公視新聞網</a>、<a href="https://www.bbc.com/zhongwen/trad" target="_blank" rel="noopener noreferrer">BBC 中文</a></p>
+      <p class="footer-note">本站僅整理公開 RSS 標題與前言重點並附上原文連結；若當日產製失敗或尚未完成，畫面會明確標示「今天尚未更新」。</p>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

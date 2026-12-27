@@ -1,0 +1,174 @@
+{
+  "status": "ok",
+  "date": "2026-12-27",
+  "date_display": "2026 年 12 月 27 日（週日）",
+  "timezone": "Asia/Taipei",
+  "generated_at": "2026-12-27T22:20:39.082958+08:00",
+  "generated_display": "2026/12/27 22:20",
+  "counts": {
+    "total": 7,
+    "domestic": 4,
+    "international": 3
+  },
+  "audio": {
+    "path": "audio/today.mp3",
+    "version": "2026-12-27-1798381239",
+    "duration_sec": 254.76,
+    "duration_display": "4:15",
+    "size_bytes": 1528560,
+    "voice": "zh-TW-HsiaoChenNeural",
+    "rate": "+0%"
+  },
+  "sources": [
+    {
+      "name": "中央通訊社",
+      "url": "https://www.cna.com.tw/"
+    },
+    {
+      "name": "公視新聞網",
+      "url": "https://news.pts.org.tw/"
+    },
+    {
+      "name": "BBC 中文",
+      "url": "https://www.bbc.com/zhongwen/trad"
+    }
+  ],
+  "source_check": [
+    {
+      "id": "pts_all",
+      "name": "公視新聞網",
+      "url": "https://news.pts.org.tw/xml/newsfeed.xml",
+      "status": "ok",
+      "entries": "22"
+    },
+    {
+      "id": "cna_politics",
+      "name": "中央通訊社",
+      "url": "https://feeds.feedburner.com/rsscna/politics",
+      "status": "ok",
+      "entries": "19"
+    },
+    {
+      "id": "cna_lifehealth",
+      "name": "中央通訊社",
+      "url": "https://feeds.feedburner.com/rsscna/lifehealth",
+      "status": "ok",
+      "entries": "20"
+    },
+    {
+      "id": "cna_finance",
+      "name": "中央通訊社",
+      "url": "https://feeds.feedburner.com/rsscna/finance",
+      "status": "ok",
+      "entries": "15"
+    },
+    {
+      "id": "cna_intworld",
+      "name": "中央通訊社",
+      "url": "https://feeds.feedburner.com/rsscna/intworld",
+      "status": "ok",
+      "entries": "20"
+    },
+    {
+      "id": "bbc_trad",
+      "name": "BBC 中文",
+      "url": "https://feeds.bbci.co.uk/zhongwen/trad/rss.xml",
+      "status": "ok",
+      "entries": "7"
+    }
+  ],
+  "script_chars": 1175,
+  "items": [
+    {
+      "id": "domestic-1",
+      "category": "domestic",
+      "category_label": "國內",
+      "source_name": "公視新聞網",
+      "source_url": "https://news.pts.org.tw/article/841834",
+      "original_title": "台鐵新自強號出軌事件初步勘驗 運安會：軌道上有異物拖行痕跡",
+      "headline": "台鐵新自強號出軌事件初步勘驗，運安會：軌道上有異物拖行痕跡",
+      "brief": "台鐵132次新自強號昨（26）日下午，行經台南柳營站時發生出軌事故。不過今日就在事故車廂從現場拉到新營站的過程中，又發生脫落，台鐵對此回應已即時處理，沒有影響旅客列車運轉。",
+      "spoken": "首先看到國內第一則焦點，根據公視新聞網報導，台鐵新自強號出軌事件初步勘驗，運安會：軌道上有異物拖行痕跡。台鐵132次新自強號昨（26）日下午，行經台南柳營站時發生出軌事故。不過今日就在事故車廂從現場拉到新營站的過程中，又發生脫落，台鐵對此回應已即時處理，沒有影響旅客列車運轉。",
+      "published_at": "2026-12-27T19:53:48+08:00",
+      "published_display": "2026/12/27 19:53"
+    },
+    {
+      "id": "domestic-2",
+      "category": "domestic",
+      "category_label": "國內",
+      "source_name": "公視新聞網",
+      "source_url": "https://news.pts.org.tw/article/841835",
+      "original_title": "綠營週三拍板立委補選人選 藍營台中黨部稱樂見藍白合",
+      "headline": "綠營週三拍板立委補選人選，藍營台中黨部稱樂見藍白合",
+      "brief": "九合一選舉結束後，8席區域立委補選，將在明（2027）年1月4日開始受理登記。民進黨預計週三中執會拍板所有人選，民眾黨也將在週一徵召政策會執行長吳皇昇參戰台中，國民黨台中市黨部表態樂見，並希望以「藍白合」決定人選。",
+      "spoken": "國內第二則消息，來自公視新聞網，綠營週三拍板立委補選人選，藍營台中黨部稱樂見藍白合。九合一選舉結束後，8席區域立委補選，將在明（2027）年1月4日開始受理登記。民進黨預計週三中執會拍板所有人選，民眾黨也將在週一徵召政策會執行長吳皇昇參戰台中，國民黨台中市黨部表態樂見，並希望以藍白合決定人選。",
+      "published_at": "2026-12-27T19:53:10+08:00",
+      "published_display": "2026/12/27 19:53"
+    },
+    {
+      "id": "domestic-3",
+      "category": "domestic",
+      "category_label": "國內",
+      "source_name": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/acul/202612270157.aspx",
+      "original_title": "北美館坂本龍一特展延長展期 實體放映會同步登場",
+      "headline": "北美館坂本龍一特展延長展期，實體放映會同步登場",
+      "brief": "北美館自10月推出「坂本龍一｜觀音．聽時」展，因應觀眾踴躍，將延長展期至2027年4月11日。坂本龍一紀錄片實體放映與座談會也將登場，邀觀眾報名參與。",
+      "spoken": "接著看到國內第三則動態，據中央通訊社報導，北美館坂本龍一特展延長展期，實體放映會同步登場。北美館自10月推出坂本龍一｜觀音．聽時展，因應觀眾踴躍，將延長展期至2027年4月11日。坂本龍一紀錄片實體放映與座談會也將登場，邀觀眾報名參與。",
+      "published_at": "2026-12-27T19:47:29+08:00",
+      "published_display": "2026/12/27 19:47"
+    },
+    {
+      "id": "domestic-4",
+      "category": "domestic",
+      "category_label": "國內",
+      "source_name": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/afe/202612270148.aspx",
+      "original_title": "3大境外金融中心前10月賺近30億美元 OBU成撐場主力",
+      "headline": "3大境外金融中心前10月賺近30億美元，OBU成撐場主力",
+      "brief": "金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支撐整體獲利引擎，因放款成長，加上業者積極布局外幣債券，帶動OBU前10月大賺29.93億美元，年增12%。",
+      "spoken": "國內最後一則重點，來自中央通訊社，3大境外金融中心前10月賺近30億美元，OBU成撐場主力。金管會統計顯示，3大境外金融中心今年前10月稅前盈餘合計29.84億美元，年增率逾8%，仍靠國際金融業務分行（OBU）支撐整體獲利引擎，因放款成長，加上業者積極布局外幣債券，帶動OBU前10月大賺29.93億美元，年增12%。",
+      "published_at": "2026-12-27T18:22:09+08:00",
+      "published_display": "2026/12/27 18:22"
+    },
+    {
+      "id": "international-1",
+      "category": "international",
+      "category_label": "國際",
+      "source_name": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612270164.aspx",
+      "original_title": "禁慶祝耶誕和新年遭美官員批影響觀光 馬爾地夫撤銷禁令",
+      "headline": "禁慶祝耶誕和新年遭美官員批影響觀光，馬爾地夫撤銷禁令",
+      "brief": "以伊斯蘭教為國教的馬爾地夫，近日宣布禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
+      "spoken": "國際第一則焦點，來自中央通訊社，禁慶祝耶誕和新年遭美官員批影響觀光，馬爾地夫撤銷禁令。以伊斯蘭教為國教的馬爾地夫，近日宣布禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
+      "published_at": "2026-12-27T21:08:47+08:00",
+      "published_display": "2026/12/27 21:08"
+    },
+    {
+      "id": "international-2",
+      "category": "international",
+      "category_label": "國際",
+      "source_name": "中央通訊社",
+      "source_url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
+      "original_title": "以色列新政府連日打擊真主黨 擊斃參謀長後再空襲黎巴嫩",
+      "headline": "以色列新政府連日打擊真主黨，擊斃參謀長後再空襲黎巴嫩",
+      "brief": "安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織「真主黨」的重要據點。而昨天以色列才剛擊斃真主黨的參謀長。",
+      "spoken": "第二則國際消息，根據中央通訊社報導，以色列新政府連日打擊真主黨，擊斃參謀長後再空襲黎巴嫩。安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織真主黨的重要據點。而昨天以色列才剛擊斃真主黨的參謀長。",
+      "published_at": "2026-12-27T21:07:45+08:00",
+      "published_display": "2026/12/27 21:07"
+    },
+    {
+      "id": "international-3",
+      "category": "international",
+      "category_label": "國際",
+      "source_name": "BBC 中文",
+      "source_url": "https://www.bbc.com/zhongwen/articles/cv6224y7dg21o/trad",
+      "original_title": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "headline": "日本溫泉：走進「地獄」，體驗延續數百年的養生傳統",
+      "brief": "在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。",
+      "spoken": "最後一則國際新聞，來自BBC 中文，日本溫泉：走進地獄，體驗延續數百年的養生傳統。在日本別府市的鐵輪地區，過去的旅客會在當地住上數星期，浸泡溫泉，並利用地熱蒸氣烹煮食物。如今，當地旅館經營者正嘗試調整這項傳統，讓它融入現代生活。",
+      "published_at": "2026-12-27T14:15:03+08:00",
+      "published_display": "2026/12/27 14:15"
+    }
+  ]
+}
