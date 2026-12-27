@@ -3,8 +3,8 @@
   "date": "2026-12-27",
   "date_display": "2026 年 12 月 27 日（週日）",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-27T22:20:39.082958+08:00",
-  "generated_display": "2026/12/27 22:20",
+  "generated_at": "2026-12-27T22:25:38.000768+08:00",
+  "generated_display": "2026/12/27 22:25",
   "counts": {
     "total": 7,
     "domestic": 4,
@@ -12,7 +12,7 @@
   },
   "audio": {
     "path": "audio/today.mp3",
-    "version": "2026-12-27-1798381239",
+    "version": "2026-12-27-1798381538",
     "duration_sec": 254.76,
     "duration_display": "4:15",
     "size_bytes": 1528560,
