@@ -1,10 +1,10 @@
 {
   "status": "ok",
-  "date": "2026-12-27",
-  "date_display": "2026 年 12 月 27 日（週日）",
+  "date": "2026-12-28",
+  "date_display": "2026 年 12 月 28 日（週一）",
   "timezone": "Asia/Taipei",
-  "generated_at": "2026-12-27T22:25:38.000768+08:00",
-  "generated_display": "2026/12/27 22:25",
+  "generated_at": "2026-12-28T06:56:45.322107+08:00",
+  "generated_display": "2026/12/28 06:56",
   "counts": {
     "total": 7,
     "domestic": 4,
@@ -12,10 +12,10 @@
   },
   "audio": {
     "path": "audio/today.mp3",
-    "version": "2026-12-27-1798381538",
-    "duration_sec": 254.76,
-    "duration_display": "4:15",
-    "size_bytes": 1528560,
+    "version": "2026-12-28-1798412205",
+    "duration_sec": 253.99,
+    "duration_display": "4:14",
+    "size_bytes": 1523952,
     "voice": "zh-TW-HsiaoChenNeural",
     "rate": "+0%"
   },
@@ -60,7 +60,7 @@
       "name": "中央通訊社",
       "url": "https://feeds.feedburner.com/rsscna/finance",
       "status": "ok",
-      "entries": "15"
+      "entries": "13"
     },
     {
       "id": "cna_intworld",
@@ -77,7 +77,7 @@
       "entries": "7"
     }
   ],
-  "script_chars": 1175,
+  "script_chars": 1189,
   "items": [
     {
       "id": "domestic-1",
@@ -136,26 +136,26 @@
       "category": "international",
       "category_label": "國際",
       "source_name": "中央通訊社",
-      "source_url": "https://www.cna.com.tw/news/aopl/202612270164.aspx",
-      "original_title": "禁慶祝耶誕和新年遭美官員批影響觀光 馬爾地夫撤銷禁令",
-      "headline": "禁慶祝耶誕和新年遭美官員批影響觀光，馬爾地夫撤銷禁令",
-      "brief": "以伊斯蘭教為國教的馬爾地夫，近日宣布禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
-      "spoken": "國際第一則焦點，來自中央通訊社，禁慶祝耶誕和新年遭美官員批影響觀光，馬爾地夫撤銷禁令。以伊斯蘭教為國教的馬爾地夫，近日宣布禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
-      "published_at": "2026-12-27T21:08:47+08:00",
-      "published_display": "2026/12/27 21:08"
+      "source_url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+      "original_title": "川普政府考慮對古巴動武 民主黨議員齊聲反對",
+      "headline": "川普政府考慮對古巴動武，民主黨議員齊聲反對",
+      "brief": "美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。",
+      "spoken": "國際第一則焦點，來自中央通訊社，川普政府考慮對古巴動武，民主黨議員齊聲反對。美軍在加勒比海地區動作不斷，川普政府可能對鄰國古巴採取軍事行動。多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。",
+      "published_at": "2026-12-28T05:17:42+08:00",
+      "published_display": "2026/12/28 05:17"
     },
     {
       "id": "international-2",
       "category": "international",
       "category_label": "國際",
       "source_name": "中央通訊社",
-      "source_url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
-      "original_title": "以色列新政府連日打擊真主黨 擊斃參謀長後再空襲黎巴嫩",
-      "headline": "以色列新政府連日打擊真主黨，擊斃參謀長後再空襲黎巴嫩",
-      "brief": "安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織「真主黨」的重要據點。而昨天以色列才剛擊斃真主黨的參謀長。",
-      "spoken": "第二則國際消息，根據中央通訊社報導，以色列新政府連日打擊真主黨，擊斃參謀長後再空襲黎巴嫩。安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織真主黨的重要據點。而昨天以色列才剛擊斃真主黨的參謀長。",
-      "published_at": "2026-12-27T21:07:45+08:00",
-      "published_display": "2026/12/27 21:07"
+      "source_url": "https://www.cna.com.tw/news/aopl/202612280007.aspx",
+      "original_title": "塞爾維亞總統大選 學生運動宣布自家候選人高票當選",
+      "headline": "塞爾維亞總統大選，學生運動宣布自家候選人高票當選",
+      "brief": "塞爾維亞「學生名單」（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇（Radomir Saicic）在今天舉行的總統選舉勝出。",
+      "spoken": "第二則國際消息，根據中央通訊社報導，塞爾維亞總統大選，學生運動宣布自家候選人高票當選。塞爾維亞學生名單（Student List）運動宣布，他們所推出的總統候選人、貝爾格勒大學化學教授賽契奇（Radomir Saicic）在今天舉行的總統選舉勝出。",
+      "published_at": "2026-12-28T05:02:39+08:00",
+      "published_display": "2026/12/28 05:02"
     },
     {
       "id": "international-3",
